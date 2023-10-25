@@ -1,5 +1,0 @@
-Sl no | Subfunction | Mean 1 | Mean2 | Mean3
--- | -- | -- | -- | --
-1 | Indications |  ![](https://www.sunrom.com/img/p/809/809_300.jpg) |  ![](https://www.indicatorlight.com/wp-content/uploads/2023/02/Dual-color-lights.jpg) |  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9RPbPkXt6PBzaQ0i9-NvqeEQC9nl-pzH4mQ&usqp=CAU)
-2 | Transforming of bits |![](https://image.made-in-china.com/202f0j00GwCTtkuYmprR/Vending-Machine-Assembly-Coil-Spring.jpg)   | ![](https://www.dornerconveyors.com/wp-content/uploads/2022/06/aquapruf-modular-cleated-belt-conveyor.jpg)  |  ![](https://www.iqsdirectory.com/articles/conveyors/roller-conveyors/gravity-roller-conveyor.jpg)
-3 | Giving command | ![](https://previews.123rf.com/images/andreypopov/andreypopov1308/andreypopov130801021/21477561-close-up-of-hand-pressing-button-of-vending-machine.jpg)  |  ![](https://www.wikihow.com/images/thumb/2/21/Use-a-Vending-Machine-Step-3-Version-2.jpg/v4-460px-Use-a-Vending-Machine-Step-3-Version-2.jpg) |  ![](https://baobao-industries.com/wp-content/uploads/2022/07/Touch-Screen-Vending-Machine-Feature-Image.webp) 
