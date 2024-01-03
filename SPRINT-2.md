@@ -1,0 +1,5 @@
+# CRICUIT DIAGRAM
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEERA12/assets/147257695/034f0915-e664-4be7-bcfb-d725aa5d4943)
+
+# PHYSICAL IMPLEMENTATION
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEERA12/assets/147257695/ce9ee99d-cd36-4614-9239-fb27c2d7d2f4)
